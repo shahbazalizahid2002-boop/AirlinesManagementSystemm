@@ -1,0 +1,17 @@
+===========================
+   AIRLINES MANAGEMENT GUI
+==============================
+1. Add Flight
+2. Register Client
+3. Delete Flight
+4. Delete Client
+5. Display Flights
+6. Display Clients
+7. Exit
+Enter choice: 1
+Flight Number: pk101
+Destination: sahiwal
+Aircraft: pia
+Departure Time: 330
+Duration: 2
+? Flight added successfully!

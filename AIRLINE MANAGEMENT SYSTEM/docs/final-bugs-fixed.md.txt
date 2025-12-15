@@ -1,0 +1,7 @@
+# Final Bugs Fixed – Week 4
+
+- Fixed input skipping issue by using cin.ignore() after menu input.
+- Removed repeated linked list traversal logic by creating helper functions.
+- Improved pointer handling to avoid null pointer access.
+- Ensured program runs without crashing during add and display operations.
+- Cleaned code formatting for better readability.

@@ -1,0 +1,4 @@
+I mainly worked on implementing and organizing the linked list structure for flights and clients.
+I learned how to use pointers and traverse linked lists efficiently.
+This project helped me understand modular programming in C++.
+If given more time, I would improve the system by adding delete and update features.
